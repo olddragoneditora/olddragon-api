@@ -93,13 +93,17 @@ _Parâmetros opcionais de URL_:
 ###### Copiar como cURL
 
 ``` shell
-curl -s https://olddragon.com.br/livros/meus.json -H "Authorization: Bearer <token>"
+curl -s https://olddragon.com.br/livros/meus.json -H "Accept: application/json" \
+     -H "User-Agent: MeuApp (email@exemplo.com)" \
+     -H "Authorization: Bearer <token>"
 ```
 
 ###### Copiar como HTTPie
 
 ``` shell
-http https://olddragon.com.br/livros/meus.json Authorization:"Bearer <token>"
+http https://olddragon.com.br/livros/meus.json Accept:application/json \
+     User-Agent:"MeuApp (email@exemplo.com)" \
+     Authorization:"Bearer <token>"
 ```
 
 Obter livro específico

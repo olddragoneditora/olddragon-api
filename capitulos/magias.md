@@ -304,13 +304,17 @@ Listar minhas magias
 ###### Copiar como cURL
 
 ``` shell
-curl -s https://olddragon.com.br/magias/minhas.json -H "Authorization: Bearer <token>"
+curl -s https://olddragon.com.br/magias/minhas.json -H "Accept: application/json" \
+     -H "User-Agent: MeuApp (email@exemplo.com)" \
+     -H "Authorization: Bearer <token>"
 ```
 
 ###### Copiar como HTTPie
 
 ``` shell
-http https://olddragon.com.br/magias/minhas.json Authorization:"Bearer <token>"
+http https://olddragon.com.br/magias/minhas.json Accept:application/json \
+     User-Agent:"MeuApp (email@exemplo.com)" \
+     Authorization:"Bearer <token>"
 ```
 
 Listar magias comunitárias
