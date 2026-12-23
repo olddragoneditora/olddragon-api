@@ -73,13 +73,17 @@ Use essas informações para:
 
 #### cURL
 ```bash
-curl -H "Authorization: Bearer TOKEN" \
+curl -H "Accept: application/json" \
+     -H "User-Agent: MeuApp (email@exemplo.com)" \
+     -H "Authorization: Bearer TOKEN" \
      https://olddragon.com.br/livros/meus.json
 ```
 
 #### HTTPie
 ```bash
 http https://olddragon.com.br/livros/meus.json \
+     Accept:application/json \
+     User-Agent:"MeuApp (email@exemplo.com)" \
      Authorization:"Bearer TOKEN"
 ```
 
@@ -87,13 +91,17 @@ http https://olddragon.com.br/livros/meus.json \
 
 #### cURL
 ```bash
-curl -H "Authorization: Bearer TOKEN" \
+curl -H "Accept: application/json" \
+     -H "User-Agent: MeuApp (email@exemplo.com)" \
+     -H "Authorization: Bearer TOKEN" \
      https://olddragon.com.br/assinatura.json
 ```
 
 #### HTTPie
 ```bash
 http https://olddragon.com.br/assinatura.json \
+     Accept:application/json \
+     User-Agent:"MeuApp (email@exemplo.com)" \
      Authorization:"Bearer TOKEN"
 ```
 

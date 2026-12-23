@@ -18,7 +18,8 @@ curl -H "User-Agent: MeuApp (email@exemplo.com)" \
      https://olddragon.com.br/monstros.json
 
 # Com autenticação OAuth
-curl -H "Authorization: Bearer SEU_TOKEN" \
+curl -H "Accept: application/json" \
+     -H "Authorization: Bearer SEU_TOKEN" \
      -H "User-Agent: MeuApp (email@exemplo.com)" \
      https://olddragon.com.br/personagens.json
 ```
@@ -31,6 +32,7 @@ http https://olddragon.com.br/monstros.json \
 
 # Com autenticação OAuth
 http https://olddragon.com.br/personagens.json \
+     Accept:application/json \
      Authorization:"Bearer SEU_TOKEN" \
      User-Agent:"MeuApp (email@exemplo.com)"
 ```
@@ -166,7 +168,7 @@ A API suporta CORS para permitir chamadas de navegadores web:
 
 #### cURL
 ```bash
-curl "https://olddragon.com.br/monstros.json?ids[]=orc&ids[]=goblin"
+curl --globoff "https://olddragon.com.br/monstros.json?ids[]=orc&ids[]=goblin"
 ```
 
 #### HTTPie
@@ -180,14 +182,14 @@ http "https://olddragon.com.br/monstros.json?ids[]=orc&ids[]=goblin"
 
 #### cURL
 ```bash
-curl -H "User-Agent: MeuApp (email@exemplo.com)" \
+curl --globoff -H "User-Agent: MeuApp (email@exemplo.com)" \
      "https://olddragon.com.br/monstros.json?concepts[]=humanoide&sizes[]=medio"
 ```
 
 #### HTTPie
 ```bash
-http "https://olddragon.com.br/monstros.json?concepts[]=humanoide&sizes[]=medio"
-     User-Agent:"MeuApp (email@exemplo.com)" \
+http "https://olddragon.com.br/monstros.json?concepts[]=humanoide&sizes[]=medio" \
+     User-Agent:"MeuApp (email@exemplo.com)"
 ```
 
 ### Atualizar PV de Personagem
@@ -195,6 +197,8 @@ http "https://olddragon.com.br/monstros.json?concepts[]=humanoide&sizes[]=medio"
 #### cURL
 ```bash
 curl -X PATCH \
+     -H "Accept: application/json" \
+     -H "User-Agent: MeuApp (email@exemplo.com)" \
      -H "Authorization: Bearer SEU_TOKEN" \
      -H "Content-Type: application/json" \
      -d '{"health_points": 15}' \
@@ -204,6 +208,8 @@ curl -X PATCH \
 #### HTTPie
 ```bash
 http PATCH https://olddragon.com.br/personagens/ID_PERSONAGEM.json \
+     Accept:application/json \
+     User-Agent:"MeuApp (email@exemplo.com)" \
      Authorization:"Bearer SEU_TOKEN" \
      health_points:=15
 ```
@@ -214,4 +220,4 @@ http PATCH https://olddragon.com.br/personagens/ID_PERSONAGEM.json \
 
 ## Licença
 
-Documentação licenciada sob [Creative Commons (CC BY-SA 4.0)](http://creativecommons.org/licenses/by-sa/4.0/).
+Documentação licenciada sob [Creative Commons (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).

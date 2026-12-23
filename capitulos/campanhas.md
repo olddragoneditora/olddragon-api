@@ -133,7 +133,9 @@ Cada campanha traz `role`, o papel de quem consulta (`master`, `co_master`, `pla
 ###### Copiar como cURL
 
 ``` shell
-curl -s -H "Authorization: Bearer SEU_TOKEN" \
+curl -s -H "Accept: application/json" \
+     -H "User-Agent: MeuApp (email@exemplo.com)" \
+     -H "Authorization: Bearer SEU_TOKEN" \
      https://olddragon.com.br/campanhas.json
 ```
 
@@ -141,6 +143,8 @@ curl -s -H "Authorization: Bearer SEU_TOKEN" \
 
 ``` shell
 http https://olddragon.com.br/campanhas.json \
+     Accept:application/json \
+     User-Agent:"MeuApp (email@exemplo.com)" \
      Authorization:"Bearer SEU_TOKEN"
 ```
 

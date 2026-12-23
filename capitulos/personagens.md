@@ -410,7 +410,9 @@ _Parâmetros opcionais de URL_:
 ###### Copiar como cURL
 
 ``` shell
-curl -s -H "Authorization: Bearer SEU_TOKEN" \
+curl -s -H "Accept: application/json" \
+     -H "User-Agent: MeuApp (email@exemplo.com)" \
+     -H "Authorization: Bearer SEU_TOKEN" \
      https://olddragon.com.br/personagens.json
 ```
 
@@ -418,6 +420,8 @@ curl -s -H "Authorization: Bearer SEU_TOKEN" \
 
 ``` shell
 http https://olddragon.com.br/personagens.json \
+     Accept:application/json \
+     User-Agent:"MeuApp (email@exemplo.com)" \
      Authorization:"Bearer SEU_TOKEN"
 ```
 
@@ -872,7 +876,9 @@ Atualizar atributos de personagem
 
 ###### Copiar como cURL
 ``` shell
-curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
+curl -X PATCH -H "Accept: application/json" \
+  -H "User-Agent: MeuApp (email@exemplo.com)" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
   -d '{"health_points": 15}' \
   https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json
 ```
@@ -880,6 +886,8 @@ curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: applica
 ###### Copiar como HTTPie
 ``` shell
 http PATCH https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json \
+  Accept:application/json \
+  User-Agent:"MeuApp (email@exemplo.com)" \
   Authorization:"Bearer $ACCESS_TOKEN" \
   health_points:=15
 ```
@@ -895,7 +903,9 @@ http PATCH https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982c
 
 ###### Copiar como cURL
 ``` shell
-curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
+curl -X PATCH -H "Accept: application/json" \
+  -H "User-Agent: MeuApp (email@exemplo.com)" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
   -d '{"experience_points": 20000}' \
   https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json
 ```
@@ -903,6 +913,8 @@ curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: applica
 ###### Copiar como HTTPie
 ``` shell
 http PATCH https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json \
+  Accept:application/json \
+  User-Agent:"MeuApp (email@exemplo.com)" \
   Authorization:"Bearer $ACCESS_TOKEN" \
   experience_points:=20000
 ```
@@ -920,7 +932,9 @@ http PATCH https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982c
 
 ###### Copiar como cURL
 ``` shell
-curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
+curl -X PATCH -H "Accept: application/json" \
+  -H "User-Agent: MeuApp (email@exemplo.com)" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
   -d '{"money_gp": 100, "money_sp": 50, "money_cp": 25}' \
   https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json
 ```
@@ -928,6 +942,8 @@ curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: applica
 ###### Copiar como HTTPie
 ``` shell
 http PATCH https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json \
+  Accept:application/json \
+  User-Agent:"MeuApp (email@exemplo.com)" \
   Authorization:"Bearer $ACCESS_TOKEN" \
   money_gp:=100 \
   money_sp:=50 \
@@ -945,7 +961,9 @@ http PATCH https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982c
 
 ###### Copiar como cURL
 ``` shell
-curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
+curl -X PATCH -H "Accept: application/json" \
+  -H "User-Agent: MeuApp (email@exemplo.com)" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
   -d '{"notes": "Encontrei uma chave misteriosa na última masmorra. Precisamos investigar a porta secreta no templo abandonado."}' \
   https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json
 ```
@@ -953,6 +971,8 @@ curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: applica
 ###### Copiar como HTTPie
 ``` shell
 http PATCH https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json \
+  Accept:application/json \
+  User-Agent:"MeuApp (email@exemplo.com)" \
   Authorization:"Bearer $ACCESS_TOKEN" \
   notes="Encontrei uma chave misteriosa na última masmorra. Precisamos investigar a porta secreta no templo abandonado."
 ```
@@ -973,7 +993,9 @@ Você pode atualizar vários atributos em uma única requisição:
 
 ###### Copiar como cURL
 ``` shell
-curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
+curl -X PATCH -H "Accept: application/json" \
+  -H "User-Agent: MeuApp (email@exemplo.com)" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
   -d '{"health_points": 25, "experience_points": 15000, "money_gp": 200, "notes": "Nível 5 alcançado!"}' \
   https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json
 ```
@@ -981,6 +1003,8 @@ curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: applica
 ###### Copiar como HTTPie
 ``` shell
 http PATCH https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c.json \
+  Accept:application/json \
+  User-Agent:"MeuApp (email@exemplo.com)" \
   Authorization:"Bearer $ACCESS_TOKEN" \
   health_points:=25 \
   experience_points:=15000 \
@@ -1117,7 +1141,9 @@ Criar item de inventário
 ###### Copiar como cURL
 
 ``` shell
-curl -X POST -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
+curl -X POST -H "Accept: application/json" \
+  -H "User-Agent: MeuApp (email@exemplo.com)" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
   -d '{"inventory_item": {"name": "Adaga", "concept": "weapon", "quantity": 1, "equipped": true, "cost": 200, "weight_in_load": 0, "description": "Pequena, Cortante ou Perfurante.", "damage_type": "slashing", "damage": "1d4"}}' \
   https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c/inventario.json
 ```
@@ -1126,6 +1152,8 @@ curl -X POST -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: applicat
 
 ``` shell
 http POST https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c/inventario.json \
+  Accept:application/json \
+  User-Agent:"MeuApp (email@exemplo.com)" \
   Authorization:"Bearer $ACCESS_TOKEN" \
   inventory_item:='{"name": "Adaga", "concept": "weapon", "quantity": 1, "equipped": true, "cost": 200, "weight_in_load": 0, "description": "Pequena, Cortante ou Perfurante.", "damage_type": "slashing", "damage": "1d4"}'
 ```
@@ -1181,7 +1209,9 @@ Obter item de inventário específico
 ###### Copiar como cURL
 
 ``` shell
-curl -s -H "Authorization: Bearer $ACCESS_TOKEN" \
+curl -s -H "Accept: application/json" \
+  -H "User-Agent: MeuApp (email@exemplo.com)" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" \
   https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c/inventario/02fd87a9-db9a-5a2e-8a95-b49e6be599c3.json
 ```
 
@@ -1189,6 +1219,8 @@ curl -s -H "Authorization: Bearer $ACCESS_TOKEN" \
 
 ``` shell
 http https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c/inventario/02fd87a9-db9a-5a2e-8a95-b49e6be599c3.json \
+  Accept:application/json \
+  User-Agent:"MeuApp (email@exemplo.com)" \
   Authorization:"Bearer $ACCESS_TOKEN"
 ```
 
@@ -1255,7 +1287,9 @@ Você pode atualizar qualquer um dos parâmetros listados na seção [Criar item
 ###### Copiar como cURL
 
 ``` shell
-curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
+curl -X PATCH -H "Accept: application/json" \
+  -H "User-Agent: MeuApp (email@exemplo.com)" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: application/json" \
   -d '{"inventory_item": {"equipped": false, "quantity": 2}}' \
   https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c/inventario/02fd87a9-db9a-5a2e-8a95-b49e6be599c3.json
 ```
@@ -1264,6 +1298,8 @@ curl -X PATCH -H "Authorization: Bearer $ACCESS_TOKEN" -H "Content-Type: applica
 
 ``` shell
 http PATCH https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c/inventario/02fd87a9-db9a-5a2e-8a95-b49e6be599c3.json \
+  Accept:application/json \
+  User-Agent:"MeuApp (email@exemplo.com)" \
   Authorization:"Bearer $ACCESS_TOKEN" \
   inventory_item:='{"equipped": false, "quantity": 2}'
 ```
@@ -1280,7 +1316,9 @@ O endpoint retorna status `204 No Content` em caso de sucesso.
 ###### Copiar como cURL
 
 ``` shell
-curl -X DELETE -H "Authorization: Bearer $ACCESS_TOKEN" \
+curl -X DELETE -H "Accept: application/json" \
+  -H "User-Agent: MeuApp (email@exemplo.com)" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" \
   https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c/inventario/02fd87a9-db9a-5a2e-8a95-b49e6be599c3.json
 ```
 
@@ -1288,5 +1326,7 @@ curl -X DELETE -H "Authorization: Bearer $ACCESS_TOKEN" \
 
 ``` shell
 http DELETE https://olddragon.com.br/personagens/59a2adaf-96e6-4569-827b-a172982cf13c/inventario/02fd87a9-db9a-5a2e-8a95-b49e6be599c3.json \
+  Accept:application/json \
+  User-Agent:"MeuApp (email@exemplo.com)" \
   Authorization:"Bearer $ACCESS_TOKEN"
 ```
